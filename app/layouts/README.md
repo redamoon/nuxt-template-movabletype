@@ -1,0 +1,7 @@
+# LAYOUTS
+
+**This directory is not required, you can delete it if you don't want to use it.**
+
+This directory contains your Application Layouts. Use `<slot />` to render page content.
+
+More information about the usage of this directory in [the documentation](https://nuxt.com/docs/4.x/directory-structure/app/layouts).
