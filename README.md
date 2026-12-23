@@ -1,11 +1,17 @@
 # nuxt-template-movabletype
 
-## envファル
+Nuxt 4 + Tailwind CSS 4 template for the Movable Type Data API.
+
+Requires **Node.js 22.22.3+** (or 24.15+).
+
+## env file
 
 ```dotenv
 API_URL=https://MY_DOMAIN/MT_INSTALL_PATH/mt-data-api.cgi/v4/sites/
-SITE_ID=1
+BLOG_ID=1
 ```
+
+`SITE_ID` is accepted as an alias of `BLOG_ID`. You can also override these with `NUXT_PUBLIC_API_URL` and `NUXT_PUBLIC_SITE_ID`.
 
 ## Build Setup
 
@@ -24,4 +30,4 @@ $ yarn start
 $ yarn generate
 ```
 
-For detailed explanation on how things work, check out [Nuxt.js docs](https://nuxtjs.org).
+For detailed explanation on how things work, check out [Nuxt docs](https://nuxt.com).
